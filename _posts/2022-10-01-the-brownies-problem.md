@@ -1,4 +1,5 @@
 ---
+math: true
 title: "The Brownies Problem"
 date: 2022-10-01T13:00:00+03:00
 categories:

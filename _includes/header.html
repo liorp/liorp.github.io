@@ -1,10 +1,9 @@
-<header>
-  <div class="menu">
-    <ul>
-      <li><a href="/">/blog</a></li>
-      <li><a href="https://liorp.dev" target="_blank">/about</a></li>
-      <li><a href="/resume/">/resume</a></li>
-      <li><a href="/settings/">/settings</a></li>
-    </ul>
-  </div>
+<header class="topbar">
+  <a class="brand" href="/">liorp@blog:~$</a>
+  <nav aria-label="Main">
+    <a href="/"{% if page.layout == "home" %} aria-current="page"{% endif %}>/blog</a>
+    <a href="/resume/"{% if page.url == "/resume/" %} aria-current="page"{% endif %}>/resume</a>
+    <a href="https://liorp.dev">liorp.dev</a>
+    <a href="/feed.xml">rss</a>
+  </nav>
 </header>

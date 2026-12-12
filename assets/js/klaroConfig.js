@@ -3,8 +3,8 @@ window.klaroConfig = {
     cookieName: 'klaro-i18n',
     lang: 'en',
     acceptAll: true,
-    default: true,
-    hideDeclineAll: true,
+    default: false,
+    mustConsent: false,
     translations: {
         zz: {
             privacyPolicyUrl: 'https://blog.liorp.dev/terms/',
@@ -13,7 +13,7 @@ window.klaroConfig = {
             consentModal: {
                 title: 'Consent',
                 description:
-                    'I use cookies to gain important analytic info in order to provide you with the best experience possible.',
+                    'Allow Google Analytics cookies to help me understand which articles people read.',
             },
             ok: 'OK',
             purposes: {
@@ -29,6 +29,9 @@ window.klaroConfig = {
             name: 'googleAnalytics',
             title: 'Google Analytics',
             purposes: ['analytics'],
+            callback(consent) {
+                window['ga-disable-G-6P7DB582X4'] = !consent
+            },
         },
     ],
 }

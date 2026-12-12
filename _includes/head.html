@@ -1,0 +1,63 @@
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="
+default-src 'none';
+connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com;
+base-uri 'self';
+form-action 'none';
+img-src 'self' https: data:;
+style-src 'self' https://fonts.googleapis.com https://cdn.kiprotect.com 'unsafe-inline';
+font-src 'self' https://fonts.gstatic.com data:;
+media-src 'self';
+object-src 'none';
+child-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://platform.twitter.com https://stackblitz.com;
+frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://platform.twitter.com https://stackblitz.com;
+script-src 'self' https://cdn.jsdelivr.net https://cdn.kiprotect.com https://www.googletagmanager.com https://www.google-analytics.com https://platform.twitter.com 'unsafe-inline';
+" />
+  {% if page.layout == "home" %}
+    <title>{{ site.title }} — Blog</title>
+    {% seo title=false %}
+  {% else %}
+    {% seo %}
+  {% endif %}
+  <link rel="alternate" type="application/atom+xml" title="Lior Pollak — Blog" href="{{ '/feed.xml' | absolute_url }}" />
+  <link rel="icon" href="/assets/images/favicon.ico" />
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" />
+  <link rel="stylesheet" href="/assets/main-hacker.css" />
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+
+  <script defer src="/assets/js/klaroConfig.js"></script>
+  <script defer data-config="klaroConfig" src="https://cdn.kiprotect.com/klaro/v0.7.9/klaro.js"></script>
+  <script type="text/plain" data-type="application/javascript" data-name="googleAnalytics">
+    if (!window.dataLayer) {
+      window.dataLayer = [];
+      const gtag = function () { window.dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-6P7DB582X4');
+      const tracker = document.createElement('script');
+      tracker.async = true;
+      tracker.src = 'https://www.googletagmanager.com/gtag/js?id=G-6P7DB582X4';
+      document.head.appendChild(tracker);
+    }
+  </script>
+
+  {% if page.math == true %}
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['\\(', '\\)'], ['$', '$']],
+          displayMath: [['\\[', '\\]'], ['$$', '$$']]
+        },
+        svg: { fontCache: 'global' }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  {% endif %}
+  {% if page.mermaid == true %}
+    <script type="module" src="/assets/js/mermaid.js"></script>
+  {% endif %}
+</head>

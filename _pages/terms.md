@@ -4,34 +4,14 @@ date: 2022-05-06T17:11:00+02:00
 title: "Terms and Privacy Policy"
 ---
 
-## Privacy Policy
-I take your privacy very seriously. This short document outlines the types of personal data that is received or collected, and how it may be used.
+## Analytics and cookies
 
-## Logs
-Like many other places on the web, I use logs to answer some important wh questions about traffic flows here. The information includes:
+Klaro remembers your analytics choice in a cookie named `klaro-i18n`. Google Analytics 4 loads only if you agree. You can decline analytics and still read every article.
 
-* IP Addresses
-* User Agents
-* Internet Service Provider (ISP)
-* Timestamps
-* Referring and exit pages
-* Number of clicks
+With your consent, Google Analytics uses cookies and sends information such as page views, referring pages, and browser and device details to Google. I use these reports to see which articles people read. [Learn how Google uses this data](https://policies.google.com/technologies/partner-sites).
 
-*This information is not linked to anything that is personally identifiable.*
+You can [change your choice](/settings/) at any time. You can also clear stored cookies in your browser.
 
-## Cookies
-When you visit this site, some “convenience” cookies are stored on your computer.
+## Hosting and embedded content
 
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers’ websites.
-
-## Google Analytics
-I use Google Analytics. If you're already here, I suppose you know why, but just in case you haven't heard of 
-Google - it helps me to understand how visitors engage. It reports website trends using cookies and web beacons without identifying individual visitors.  
-For more information you can read the [Google Analytics Privacy Policy][google-analytics-privacy-policy].
-
-## Google AdSense
-I use Google AdSense, since this website ain't gonna pay for itself. The Google AdSense service uses a DoubleClick cookie to serve more relevant ads across the web and limit the number of times that a given ad is shown to you.  
-For more information you can read the [Google AdSense Privacy Policy][google-adsense-privacy-policy].
-
-[google-analytics-privacy-policy]: https://policies.google.com/technologies/partner-sites
-[google-adsense-privacy-policy]: https://policies.google.com/technologies/ads
+GitHub Pages hosts this blog and may log requests, including IP addresses. The blog loads fonts and scripts from external providers. Some articles embed content from YouTube, X, or StackBlitz. Your browser may contact these services independently of your Google Analytics choice.

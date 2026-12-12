@@ -1,4 +1,5 @@
 ---
+math: true
 title: "The Math Behind the Card Game Set"
 date: 2024-10-24T16:00:00+03:00
 categories:

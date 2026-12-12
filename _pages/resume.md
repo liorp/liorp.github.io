@@ -1,6 +1,6 @@
 ---
 layout: page
-title: /resume
+title: Resume
 permalink: /resume/
 ---
 
@@ -8,13 +8,11 @@ permalink: /resume/
 $ cat resume.txt
 ```
 
+[liorp.dev](https://liorp.dev) · [GitHub](https://github.com/liorp) · [LinkedIn](https://www.linkedin.com/in/lior-pollak/) · [X](https://x.com/LiorPollak)
+
 ## SUMMARY
 
-CTO, entrepreneur and builder. Solving great problems with even greater tools.
-
-I specialize in scalable systems and AI-native development - from microservices architecture to agentic workflows.
-
-Open source contributor. Problem solver. Lifelong learner.
+I'm a cofounder and CTO building AI-native products and the platforms behind them. I design distributed systems, build integrations, and use LLMs and agents to automate work across teams.
 
 ## EXPERIENCE
 
@@ -41,13 +39,11 @@ At Sweet Security, a CNAPP cybersecurity startup, I played a leading role in bui
 
 <b>2016 – 2017 | Chief Digital Officer | Bar Ilan University's Students' Association</b>
 
-<b>2012 – Now | Open Source & Freelance</b>
+<b>2012 – Now | Open Source & Independent Projects</b>
 
-Independently developed apps and contributed to open source.
-
-- Contributions: splunk_handler, tendo, boardgame.io
-- Creations: eager_cache, react-dvd-player-animation, pysteg, cmprsr, milan
-- Apps: Doryt, Ohel-Shem, Evade, TaleMe
+- **Creations / Web** — [agent-course](https://agent-course.liorp.dev/), [milan](https://milan.liorp.dev/), [cmprsr](https://cmprsr.liorp.dev/), [fireplace](https://fireplace.liorp.dev/), [hzi](https://hzi.liorp.dev/), eager_cache, react-dvd-player-animation, pysteg
+- **iOS Apps** — [Evade](https://liorp.dev/evade/), [TaleMe](https://liorp.dev/taleme/), [Offcut](https://liorp.dev/offcut/), [Cashout](https://liorp.dev/cashout/), [HeatCheck](https://liorp.dev/heatcheck/), [Cuecard](https://liorp.dev/cuecard/), [Acreage](https://liorp.dev/acreage/), [DeepWave](https://liorp.dev/deepwave/), [HeyFitt](https://liorp.dev/heyfitt/), Doryt, Ohel-Shem
+- **Open Source Contributions** — splunk_handler, tendo, boardgame.io
 
 ## EDUCATION
 
@@ -60,9 +56,9 @@ B.Sc. in Mathematics and Physics (Combined), Cum Laude
 ## SKILLS
 
 - <b>Languages & Frameworks:</b> Python (Django, DRF), JavaScript, TypeScript (React)
-- <b>DevOps & Infrastructure:</b> CI/CD, Docker, Kubernetes, Kafka, MongoDB, Git
+- <b>Systems Architecture & Platform Engineering:</b> CI/CD, Docker, Kubernetes, Kafka, PostgreSQL, MongoDB, Git
 - <b>Cloud & Integrations:</b> AWS, Elasticsearch, SIEM tools
-- <b>AI & Agents:</b> Claude Code, Codex, multi-agent workflows, subagents & skills
+- <b>LLMs & Agents:</b> Claude Code, Codex, multi-agent workflows, subagents & skills
 
 ## ACCOLADES
 

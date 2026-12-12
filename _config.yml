@@ -1,9 +1,8 @@
-# Site settings
-title: liorp@blog:~$
-name: liorp
+title: "Lior Pollak"
+name: "Lior Pollak"
+author: "Lior Pollak"
 email: liorp at me dot com
-description: >-
-  Fullstack developer. Python, JS, React, Django. Math & physics enthusiast.
+description: "Cofounder & CTO building AI-native products, agentic workflows, and scalable systems. Essays on software engineering, AI, and math."
 baseurl: ""
 url: "https://blog.liorp.dev"
 
@@ -23,51 +22,35 @@ permalink: /:categories/:title/
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-remote-theme
 
-# Pagination
-paginate: 10
-paginate_path: /page:num/
-
-# Navigation - using custom _includes/header.html instead
-# header_pages:
-#   - _pages/blog.md
-#   - _pages/about.md
-#   - _pages/resume.md
-
-# Footer
-footer: >-
-  <a href="https://github.com/liorp">github</a> |
-  <a href="https://twitter.com/liorpollak">twitter</a> |
-  <a href="https://www.linkedin.com/in/lior-pollak-0b039170">linkedin</a>
-
-# SEO
-author: liorp
 twitter:
-  username: liorpollak
+  username: LiorPollak
+  card: summary_large_image
 social:
-  name: liorp
+  name: Lior Pollak
   links:
-    - https://twitter.com/liorpollak
+    - https://x.com/LiorPollak
     - https://github.com/liorp
-    - https://www.linkedin.com/in/lior-pollak-0b039170
+    - https://www.linkedin.com/in/lior-pollak/
+    - https://liorp.dev
 
-# Analytics (optional - uncomment to enable)
-# tracking:
-#   script_src:
-#     - "https://www.googletagmanager.com/gtag/js?id=UA-193470211-1"
-#   async: true
+footer: >-
+  <a href="https://github.com/liorp">GitHub</a> |
+  <a href="https://x.com/LiorPollak">X</a> |
+  <a href="https://www.linkedin.com/in/lior-pollak/">LinkedIn</a> |
+  <a href="/feed.xml">RSS</a> |
+  <a href="/settings/">Analytics/Privacy</a>
 
-# Comments disabled (utterances not supported by this theme)
-
-# Include pages
 include:
   - _pages
 
-# Defaults
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-default.png
   - scope:
       path: ""
       type: posts
@@ -78,3 +61,5 @@ defaults:
       type: pages
     values:
       layout: page
+      seo:
+        type: WebPage

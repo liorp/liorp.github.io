@@ -1,0 +1,43 @@
+---
+layout: default
+---
+<h1>Blog</h1>
+<p>AI-native systems, software engineering, and math — by <a href="https://liorp.dev">Lior Pollak</a>.</p>
+
+<div id="filters" role="group" aria-label="Filter posts by topic" hidden>
+  {% assign filters = "All AI Engineering Math Essays" | split: " " %}
+  {% for filter in filters %}
+    <button type="button" aria-pressed="{{ forloop.first }}">{{ filter }}</button>
+  {% endfor %}
+</div>
+<ul class="posts">
+  {% for post in site.posts %}
+    {% assign labels = post.categories | concat: post.tags %}
+    {% capture topics %}
+      {% if labels contains "ai" %}AI{% endif %}
+      {% if labels contains "math" or labels contains "ml" %}Math{% endif %}
+      {% if labels contains "essays" or labels contains "career" or labels contains "allstack" or labels contains "nomouse" %}Essays{% endif %}
+      {% unless labels contains "math" or labels contains "essays" %}Engineering{% endunless %}
+    {% endcapture %}
+    <li data-topics="{{ topics | normalize_whitespace }}">
+      <time datetime="{{ post.date | date_to_xmlschema }}">[ {{ post.date | date: "%Y-%m-%d" }} ]</time>
+      <a href="{{ post.url }}">{{ post.title | escape }}</a>
+      <p>{{ post.description | default: post.excerpt | strip_html | strip | truncate: 140 | escape_once }}</p>
+    </li>
+  {% endfor %}
+</ul>
+<script>
+  const filters = document.getElementById('filters');
+  const posts = document.querySelectorAll('[data-topics]');
+  filters.addEventListener('click', ({ target }) => {
+    if (!target.matches('button')) return;
+    const topic = target.textContent;
+    for (const button of filters.children) {
+      button.setAttribute('aria-pressed', button === target);
+    }
+    for (const post of posts) {
+      post.hidden = topic !== 'All' && !post.dataset.topics.split(' ').includes(topic);
+    }
+  });
+  filters.hidden = false;
+</script>
