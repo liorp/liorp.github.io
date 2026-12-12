@@ -16,9 +16,9 @@ Founder \| Advisor · Tel Aviv-Yafo, Israel · [liorp@me.com](mailto:liorp@me.co
 
 Solving great problems with even greater tools.
 
-At Wonderful I built core AI-agent infrastructure and tailored solutions for strategic prospects that helped close multi-million-dollar enterprise contracts. At Sweet Security I built the integrations enterprise buyers asked for (Splunk, Microsoft Sentinel, AWS Security Hub, Jira, Slack, Teams), helping close major enterprise deals.
+At Wonderful I worked on core enterprise AI-agent infrastructure, modernized the core tech stack, and built tailored solutions for strategic prospects that helped close multi-million-dollar enterprise contracts. At Sweet Security I led core frontend and backend platform initiatives and built the enterprise integrations buyers asked for (Splunk, Microsoft Sentinel, AWS Security Hub, Jira, Slack, Teams), helping close major enterprise deals.
 
-Before that, five years as an R&D officer in IDF Military Intelligence, where I also commanded the course that trained new recruits. B.Sc. in math and physics during high school, M.Sc. in math during my service — both cum laude.
+Before that, five years as an R&D officer in IDF Military Intelligence — leading scalable systems, microservices, and agentic workflows, and commanding the course that trained new recruits. B.Sc. in math and physics during high school, M.Sc. in math during my service — both cum laude.
 
 I write about building AI-native systems and using AI agents on my own problems — from scanning 53 hours of CCTV in under two hours to find who scratched my car, to preparing a small-claims case against United Airlines that settled in my favor.
 
@@ -28,9 +28,9 @@ I write about building AI-native systems and using AI agents on my own problems 
 
 <b>Dec 2025 – Apr 2026 | Senior Software Engineer | Wonderful</b>
 
+- Built core AI-agent infrastructure for enterprise deployments and led modernization of the core tech stack
 - Built tailored solutions for strategic prospects that helped close multi-million-dollar enterprise contracts
-- Built core AI-agent infrastructure for enterprise deployments
-- Built the CEO dashboard tracking FTE hours saved by agents and call success rates
+- Built the CEO-facing dashboard tracking FTE hours saved by agents and call success/failure rates
 
 <b>2025 – 2026 | Cofounder & CEO | heyfitt</b>
 
@@ -38,16 +38,21 @@ Turning my own struggle for consistency into an AI coach that keeps you on track
 
 <b>Aug 2023 – Dec 2025 | Senior Software Engineer | Sweet Security</b>
 
-- Built enterprise integrations buyers asked for — Splunk, Microsoft Sentinel, AWS Security Hub, Jira, Slack, and Teams — parsing 3K messages per second in Kafka queues and helping close major enterprise deals
-- Built the CISO-facing dashboard showing cloud security posture at a glance
+- Built the enterprise integrations buyers asked for — Splunk, Microsoft Sentinel, AWS Security Hub, Jira, Slack, and Teams — parsing 3K messages per second in Kafka queues and helping close major enterprise deals
+- Led frontend modernization, migrating the codebase to Vite + React 19 and improving build times from minutes to seconds
+- Built the CISO-facing dashboard providing visual insights into cloud security posture at a glance
 - Led real-time Kubernetes cloud inventory for customers' DevSecOps teams
-- Led frontend modernization to Vite + React 19, reducing build times from minutes to seconds
-- Migrated backend data layer from MongoDB to Elasticsearch with a reusable DAL, and onboarded/mentored engineers
+- Migrated backend data layer from MongoDB to Elasticsearch, designing a reusable DAL and controller utilities
+- Onboarded and mentored new engineers, contributing to team growth and code quality
 
-<b>Mar 2018 – May 2023 | Officer | Israeli Military Intelligence</b>
+<b>Mar 2018 – May 2023 | R&D Officer | Israeli Military Intelligence</b>
 
-- Five years as an R&D officer leading core projects in a high-security environment
-- Commanded the course that trained new recruits
+- Led core projects in a high-security environment focused on scalability, user experience, and robustness
+- Built an agentic system for aiding and replacing intelligence workflows
+- Upscaled a RabbitMQ + Celery system to handle thousands of messages at peak, improving scale by 50% and reducing runtime by 33%
+- Re-architected 3 projects into Helm-based microservices monitored with Splunk dashboards
+- Migrated 2 legacy systems to Python 3 while building extensive testing infrastructure
+- Designed and delivered internal training; served as course commander for new recruits
 - Completed an M.Sc. in Mathematics (Excellence Program, cum laude) in parallel
 
 <b>Nov 2017 – Feb 2018 | iOS Team Lead | iStudent Israel</b>
@@ -77,9 +82,9 @@ B.Sc. in Physics and Mathematics (Combined), Cum Laude — completed during high
 ## SKILLS
 
 - **Core:** Entrepreneurship, Full Stack, iOS Development, Systems Architecture, Platform Engineering
-- **AI & Agents:** Claude Code, Codex, AI-agent infrastructure, multi-agent workflows, subagents & skills
-- **Languages & Frameworks:** Python (Django, DRF), TypeScript, JavaScript (React)
-- **Infrastructure & Cloud:** AWS, Kubernetes, Docker, Kafka, Elasticsearch, PostgreSQL, MongoDB, CI/CD, SIEM integrations
+- **AI & Agents:** Claude Code, Codex, AI-agent infrastructure, agentic workflows, multi-agent systems, subagents & skills
+- **Languages & Frameworks:** Python (Django, DRF, Celery), TypeScript, JavaScript (React)
+- **Infrastructure & Cloud:** AWS, Kubernetes, Helm, Docker, Kafka, RabbitMQ, Elasticsearch, PostgreSQL, MongoDB, Splunk, CI/CD, SIEM integrations
 
 ## LANGUAGES
 
